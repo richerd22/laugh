@@ -1,0 +1,37 @@
+[
+ {
+  "q": "What is a laugh track?",
+  "a": "It is the recording of audience laughter on a show's soundtrack. It can hold the real studio audience, laughs from a library, or a mix of both.",
+  "section": "basics"
+ },
+ {
+  "q": "What is sweetening?",
+  "a": "Sweetening is editing, smoothing or boosting the laughter of a real audience after the recording. It can also mean trimming a laugh that ran too long.",
+  "section": "basics"
+ },
+ {
+  "q": "Does \"filmed before a live studio audience\" mean the laughs are real?",
+  "a": "It means an audience was there. Laughs may still be moved between takes, and some shows have added recorded ones.",
+  "section": "basics"
+ },
+ {
+  "q": "Are the people on laugh tracks dead?",
+  "a": "Some may be, but the claim that most of them are is out of date. Sound engineers keep adding new laughs to their libraries.",
+  "section": "basics"
+ },
+ {
+  "q": "What was a claque?",
+  "a": "A claque was an organized group paid to applaud, laugh or weep from inside the audience. A Paris office was supplying them to theaters from 1820.",
+  "section": "history"
+ },
+ {
+  "q": "Who first let a radio audience laugh on air?",
+  "a": "Eddie Cantor usually gets the credit, for dropping a no-laughing rule in 1932. Fred Allen credited Ed Wynn.",
+  "section": "history"
+ },
+ {
+  "q": "What was the first TV show with a laugh track?",
+  "a": "The Hank McCune Show, which reached NBC on September 9, 1950, is the one usually credited.",
+  "section": "history"
+ }
+]

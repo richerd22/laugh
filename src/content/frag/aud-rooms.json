@@ -1,0 +1,398 @@
+[
+ {
+  "name": "Saturday Night Live",
+  "place": "30 Rockefeller Plaza, New York",
+  "year": "2026",
+  "kind": "Comedy",
+  "how": "Free email lottery in August, or an online standby reservation",
+  "detail": "Two tickets for a random date; ages 16 and up; dress rehearsal at 8 p.m., broadcast at 11:30 p.m.",
+  "source_url": "https://www.nbc.com/nbc-insider/how-to-get-SNL-tickets"
+ },
+ {
+  "name": "The Tonight Show Starring Jimmy Fallon",
+  "place": "30 Rockefeller Plaza, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free through 1iota; standby cards on taping day from 8 a.m. to 3 p.m.",
+  "detail": "Ages 16 and up; no phones or cameras in the studio",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "Late Night with Seth Meyers",
+  "place": "Studio 8G, 30 Rockefeller Plaza, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free through 1iota, released about a month ahead; standby cards from 8 a.m.",
+  "detail": "Ages 16 and up; one taping every four months",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "The Daily Show",
+  "place": "733 Eleventh Avenue, New York",
+  "year": "2026",
+  "kind": "Comedy",
+  "how": "Free through 1iota, first come, first served at the door",
+  "detail": "Ages 18 and up with ID",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "Last Week Tonight with John Oliver",
+  "place": "CBS Broadcast Center, New York",
+  "year": "2026",
+  "kind": "Comedy",
+  "how": "Lottery on Tuesdays at 3 p.m.; standby line on Saturdays",
+  "detail": "Ages 18 and up",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "The Drew Barrymore Show",
+  "place": "530 W. 57th Street, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free through 1iota, up to four per booking",
+  "detail": "Ages 18 and up, or 16 and 17 with a parent or guardian",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "Live with Kelly and Mark",
+  "place": "7 Hudson Square, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free request through 1iota; standby numbers from 7 a.m.",
+  "detail": "Nobody under 10; ages 10 to 17 with an adult",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "The View",
+  "place": "50 Vandam Street, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free through 1iota; a ticket does not guarantee entry",
+  "detail": "Ages 16 and up",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "Tamron Hall",
+  "place": "50 Vandam Street, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free through 1iota, up to four per booking",
+  "detail": "Ages 16 and up",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "Today",
+  "place": "Rockefeller Plaza, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "No ticket needed for the outdoor plaza; signing up is encouraged",
+  "detail": "The crowd stands outdoors on the plaza",
+  "source_url": "https://www.nyctourism.com/articles/tv-show-tapings/"
+ },
+ {
+  "name": "The Late Show with Stephen Colbert",
+  "place": "Ed Sullivan Theater, New York",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Was free through 1iota, two tickets at most",
+  "detail": "370 seats. The show has ended; its last episode aired May 21, 2026",
+  "source_url": "https://www.nyctourism.com/articles/how-to-see-a-live-taping-of-the-late-show-with-stephen-colbert"
+ },
+ {
+  "name": "Jeopardy!",
+  "place": "Sony Pictures Studios, Culver City, California",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free and limited, first come, first served",
+  "detail": "Five episodes a day in front of two audiences; ages 8 and up with an adult",
+  "source_url": "https://www.discoverlosangeles.com/things-to-do/how-to-attend-live-tv-tapings-in-los-angeles"
+ },
+ {
+  "name": "Wheel of Fortune",
+  "place": "Sony Pictures Studios, Culver City, California",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free, up to four people, often released days ahead",
+  "detail": "Tapings at noon or 3:15 p.m.; ages 8 and up",
+  "source_url": "https://www.discoverlosangeles.com/things-to-do/how-to-attend-live-tv-tapings-in-los-angeles"
+ },
+ {
+  "name": "The Price Is Right",
+  "place": "Haven Studios, Glendale, California",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free, requested through On Camera Audiences",
+  "detail": "Moved here from Television City; tapings typically Monday to Wednesday at 8 a.m., noon and 2:30 p.m.",
+  "source_url": "https://timeout.com/los-angeles/things-to-do/tv-show-tickets-in-la"
+ },
+ {
+  "name": "Let's Make a Deal",
+  "place": "Haven Studios, Glendale, California",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free, as Priority or General tickets requested online",
+  "detail": "One recording per request",
+  "source_url": "https://freetoursbyfoot.com/los-angeles-tv-show-tickets/"
+ },
+ {
+  "name": "Family Feud",
+  "place": "Trilith Studios, Fayetteville, Georgia",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free Priority or General tickets requested online",
+  "detail": "Families audition separately by video",
+  "source_url": "https://freetoursbyfoot.com/los-angeles-tv-show-tickets/"
+ },
+ {
+  "name": "America's Got Talent",
+  "place": "Pasadena Civic Auditorium, California",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free through On Camera Audiences",
+  "detail": "A talent show; ages 8 and up with an adult; pick only one arrival time",
+  "source_url": "https://www.discoverlosangeles.com/things-to-do/how-to-attend-live-tv-tapings-in-los-angeles"
+ },
+ {
+  "name": "Dancing with the Stars",
+  "place": "Television City, Los Angeles",
+  "year": "2025",
+  "kind": "Game",
+  "how": "Free sign-up through On Camera Audiences, first come, first served",
+  "detail": "A live dance contest; entry is not guaranteed",
+  "source_url": "https://www.discoverlosangeles.com/things-to-do/how-to-attend-live-tv-tapings-in-los-angeles"
+ },
+ {
+  "name": "Jimmy Kimmel Live!",
+  "place": "El Capitan Entertainment Center, Los Angeles",
+  "year": "2025",
+  "kind": "Talk",
+  "how": "Free through 1iota; more tickets issued than seats",
+  "detail": "Taping lasts about 90 minutes; phones are checked in with security",
+  "source_url": "https://www.discoverlosangeles.com/things-to-do/how-to-attend-live-tv-tapings-in-los-angeles"
+ },
+ {
+  "name": "Real Time with Bill Maher",
+  "place": "Television City, Los Angeles",
+  "year": "2025",
+  "kind": "Talk",
+  "how": "Free, through a request form",
+  "detail": "Pick up to two dates",
+  "source_url": "https://freetoursbyfoot.com/los-angeles-tv-show-tickets/"
+ },
+ {
+  "name": "Ellen",
+  "place": "Stage 1, Warner Bros. Studios, Burbank, California",
+  "year": "2022",
+  "kind": "Talk",
+  "how": "Was free, one taping per season",
+  "detail": "The show has ended; it last aired in 2022",
+  "source_url": "https://freetoursbyfoot.com/los-angeles-tv-show-tickets/"
+ },
+ {
+  "name": "Tosh.0",
+  "place": "Culver City, California",
+  "year": "2020",
+  "kind": "Comedy",
+  "how": "Was free, with many tickets given out by lottery from a waitlist",
+  "detail": "The show has ended; it last aired in 2020",
+  "source_url": "https://freetoursbyfoot.com/los-angeles-tv-show-tickets/"
+ },
+ {
+  "name": "Happy's Place",
+  "place": "Universal Studios Lot, Los Angeles",
+  "year": "2024",
+  "kind": "Sitcom",
+  "how": "Free through 1iota, up to four; more issued than seats",
+  "detail": "Ages 18 and up",
+  "source_url": "https://nbc.com/nbc-insider/how-to-get-tickets-happys-place-live-taping"
+ },
+ {
+  "name": "Georgie & Mandy's First Marriage",
+  "place": "Warner Bros. Studios, Burbank, California",
+  "year": "2025",
+  "kind": "Sitcom",
+  "how": "Free through 1iota, up to four at a time",
+  "detail": "Season 2 taped mostly on Tuesdays from August to December; ages 18 and up",
+  "source_url": "https://www.tvinsider.com/1207063/georgie-and-mandys-first-marriage-season-2-filming-taping"
+ },
+ {
+  "name": "The Conners",
+  "place": "Radford Studio Center, Studio City, California",
+  "year": "2022",
+  "kind": "Sitcom",
+  "how": "Was free through 1iota",
+  "detail": "Seven scenes took one visitor about two and a half hours. The show has ended",
+  "source_url": "https://www.goworldtravel.com/studio-audience-in-studio-city-checking-out-the-connors-television-taping/"
+ },
+ {
+  "name": "The Big Bang Theory",
+  "place": "Warner Bros. Studios, Burbank, California",
+  "year": "2019",
+  "kind": "Sitcom",
+  "how": "Was free; fans camped overnight for the finale taping",
+  "detail": "The show ended in 2019, after 12 seasons",
+  "source_url": "https://www.cbsnews.com/losangeles/news/big-bang-theory-fans-camp-out-burbank/"
+ },
+ {
+  "name": "Dads",
+  "place": "Hollywood, California",
+  "year": "2013",
+  "kind": "Sitcom",
+  "how": "Seats filled largely by students and other groups",
+  "detail": "Nearly five hours for one episode of a little more than 20 minutes",
+  "source_url": "https://grantland.com/hollywood-prospectus/we-went-there-the-last-days-of-dads/"
+ },
+ {
+  "name": "I Love Lucy",
+  "place": "Hollywood, California",
+  "year": "1952",
+  "kind": "Sitcom",
+  "how": "An audience sat in for Friday evening filming",
+  "detail": "About 60 minutes of filming for 22 minutes of show",
+  "source_url": "https://theasc.com/articles/filming-the-i-love-lucy-show"
+ },
+ {
+  "name": "Wait Wait... Don't Tell Me!",
+  "place": "Studebaker Theater, Chicago",
+  "year": "2022",
+  "kind": "Radio",
+  "how": "Tickets through NPR and the theater",
+  "detail": "About 600 seats; first taping there was June 16, 2022",
+  "source_url": "https://www.npr.org/about-npr/1098802339/wait-wait-dont-tell-me-moves-to-chicagos-studebaker-theater"
+ },
+ {
+  "name": "The News Quiz",
+  "place": "BBC Radio 4, London",
+  "year": "2022",
+  "kind": "Radio",
+  "how": "Free from the BBC, booked when tickets are released",
+  "detail": "A radio panel show recorded with an audience",
+  "source_url": "https://londoncheapo.com/entertainment/how-to-get-tv-audience-tickets"
+ },
+ {
+  "name": "Dead Ringers",
+  "place": "BBC, London",
+  "year": "2024",
+  "kind": "Radio",
+  "how": "Free from the BBC ticket site",
+  "detail": "An impressions show listed with the BBC's radio recordings",
+  "source_url": "https://londonist.com/london/things-to-do/how-get-tickets-tv-radio-recordings-in-london"
+ },
+ {
+  "name": "Strictly Come Dancing",
+  "place": "Elstree, Hertfordshire, England",
+  "year": "2022",
+  "kind": "Game",
+  "how": "Free, by BBC random draw",
+  "detail": "A dance contest",
+  "source_url": "https://londoncheapo.com/entertainment/how-to-get-tv-audience-tickets"
+ },
+ {
+  "name": "The Graham Norton Show",
+  "place": "London",
+  "year": "2026",
+  "kind": "Talk",
+  "how": "Free through SRO Audiences",
+  "detail": "A chat show",
+  "source_url": "https://www.moneysavingexpert.com/deals/free-audience-tickets"
+ },
+ {
+  "name": "Have I Got News For You",
+  "place": "London",
+  "year": "2026",
+  "kind": "Comedy",
+  "how": "Free through SRO Audiences",
+  "detail": "A satirical news quiz",
+  "source_url": "https://www.moneysavingexpert.com/deals/free-audience-tickets"
+ },
+ {
+  "name": "Mock the Week",
+  "place": "London",
+  "year": "2017",
+  "kind": "Comedy",
+  "how": "Free through SRO Audiences; more tickets than seats",
+  "detail": "A couple of hours or more for a half-hour show; step-free entry was arranged on request",
+  "source_url": "https://welleyenever.com/2017/06/30/mock-the-week/"
+ },
+ {
+  "name": "Britain's Got Talent",
+  "place": "United Kingdom",
+  "year": "2026",
+  "kind": "Game",
+  "how": "Free through Applause Store",
+  "detail": "A talent show",
+  "source_url": "https://www.moneysavingexpert.com/deals/free-audience-tickets"
+ },
+ {
+  "name": "22 Minutes",
+  "place": "Canada",
+  "year": "2024",
+  "kind": "Comedy",
+  "how": "Subscribe to the show's newsletter for taping news",
+  "detail": "A CBC satire show",
+  "source_url": "https://cbchelp.cbc.ca/hc/en-ca/articles/217370328-How-do-I-get-tickets-to-a-show-taping"
+ },
+ {
+  "name": "The Debaters",
+  "place": "On tour, Canada",
+  "year": "2024",
+  "kind": "Radio",
+  "how": "Check the show's tour dates",
+  "detail": "A CBC comedy debate show",
+  "source_url": "https://cbchelp.cbc.ca/hc/en-ca/articles/217370328-How-do-I-get-tickets-to-a-show-taping"
+ },
+ {
+  "name": "Because News",
+  "place": "Canada",
+  "year": "2024",
+  "kind": "Radio",
+  "how": "Send the CBC your preferred dates",
+  "detail": "A CBC news quiz",
+  "source_url": "https://cbchelp.cbc.ca/hc/en-ca/articles/217370328-How-do-I-get-tickets-to-a-show-taping"
+ },
+ {
+  "name": "Show Me the Movie",
+  "place": "Network Ten Studios, Sydney",
+  "year": "2019",
+  "kind": "Game",
+  "how": "Free through That's the Ticket",
+  "detail": "Ages 16 and up",
+  "source_url": "https://www.timeout.com/sydney/things-to-do/get-free-tickets-to-see-your-favourite-tv-shows-live-in-sydney"
+ },
+ {
+  "name": "1iota",
+  "place": "Online, United States",
+  "year": "2026",
+  "kind": "Tickets",
+  "how": "Free; Priority tickets check in first, General tickets after",
+  "detail": "Even Priority is not a guarantee of admission",
+  "source_url": "https://help.1iota.com/support/solutions/articles/1000028737/thumbs_up"
+ },
+ {
+  "name": "Applause Store",
+  "place": "Online, United Kingdom",
+  "year": "2026",
+  "kind": "Tickets",
+  "how": "Free; more tickets issued than seats",
+  "detail": "Most recordings take at least two to three hours",
+  "source_url": "https://applausestore.com/faqs"
+ },
+ {
+  "name": "That's the Ticket",
+  "place": "Online, Australia",
+  "year": "2026",
+  "kind": "Tickets",
+  "how": "Free; each offer lasts 48 hours",
+  "detail": "Group and VIP tickets are guaranteed if you arrive on time; General admission is not",
+  "source_url": "https://www.thatstheticket.com.au/help"
+ },
+ {
+  "name": "Audiences Unlimited",
+  "place": "Los Angeles",
+  "year": "Not stated",
+  "kind": "Tickets",
+  "how": "Free",
+  "detail": "Listed more than 60 shows; most sitcoms set the minimum age at 16",
+  "source_url": "https://www.seeing-stars.com/Tapings/AudiencesUnlimited.shtml"
+ }
+]

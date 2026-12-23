@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Are TV show tapings free?",
+  "a": "Yes, tickets to most TV tapings cost nothing. Shows give out more tickets than seats, so arrive at least an hour early.",
+  "section": "audience"
+ },
+ {
+  "q": "How long does a sitcom taping take?",
+  "a": "Usually three to five hours for an episode that airs at about 22 minutes. Scenes are played several times and lines are rewritten in between.",
+  "section": "audience"
+ },
+ {
+  "q": "How old do you have to be to sit in a studio audience?",
+  "a": "It depends on the show. Saturday Night Live and The Tonight Show set the age at 16, The Daily Show at 18, and Jeopardy! at 8 with an adult.",
+  "section": "audience"
+ },
+ {
+  "q": "How do I get SNL tickets?",
+  "a": "Send one email per household to NBC in August. Winners get two tickets for a random date, and standby reservations open at 10 a.m. on the Thursday before each show.",
+  "section": "audience"
+ },
+ {
+  "q": "Do studio audience members get paid?",
+  "a": "Most don't. Some shows hire people when fans won't fill the seats, and reported pay in 2015 ran from about $50 to $70 a taping.",
+  "section": "audience"
+ },
+ {
+  "q": "Why does applause spread?",
+  "a": "People respond to the sound of others clapping. A 2013 study found the chance of joining in rose with the share of the room already clapping.",
+  "section": "crowd"
+ },
+ {
+  "q": "Is fake crowd noise allowed in the NFL?",
+  "a": "The league restricts it. In 2015 it fined the Atlanta Falcons $350,000 and took a fifth-round draft pick for playing recorded crowd noise during games.",
+  "section": "crowd"
+ },
+ {
+  "q": "Where did the crowd noise come from in 2020?",
+  "a": "Often from video games. Sky used sounds from EA's FIFA series, baseball used MLB The Show, and the NBA mixed NBA 2K clips with real game recordings.",
+  "section": "crowd"
+ }
+]

@@ -1,0 +1,78 @@
+{
+ "title": "The Laugh: how laugh tracks work - the Laff Box, canned laughter, studio audiences and who is really laughing",
+ "description": "An independent, cited field guide to laugh tracks and audiences: Charley Douglass and the Laff Box, which sitcoms used canned laughter, how studio audiences and warm-up comics work, hired clappers, crowd noise in empty stadiums, laughing records and what experiments found.",
+ "paths": [
+  {
+   "who": "Heard that laugh twice",
+   "title": "The box",
+   "blurb": "What a laugh track is, and the man who kept it padlocked.",
+   "slugs": [
+    "basics",
+    "box",
+    "shows"
+   ]
+  },
+  {
+   "who": "Has a ticket",
+   "title": "The seats",
+   "blurb": "Free, overbooked and six hours long. Bring a sweater.",
+   "slugs": [
+    "audience",
+    "crowd"
+   ]
+  },
+  {
+   "who": "Wants proof",
+   "title": "The lab",
+   "blurb": "Bad jokes, brain scanners and an outbreak at a school.",
+   "slugs": [
+    "science",
+    "world"
+   ]
+  },
+  {
+   "who": "Likes the old stuff",
+   "title": "The history",
+   "blurb": "Hired clappers, laughing records and where it all went.",
+   "slugs": [
+    "history",
+    "records",
+    "now"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a laugh track?",
+   "a": "Recorded audience laughter on a show's soundtrack. It can be the people who watched the scene being made, laughs from a library, or both."
+  },
+  {
+   "q": "Who invented the Laff Box?",
+   "a": "Charley Douglass, a CBS sound engineer, in the early 1950s. The usual count is 320 laughs on 32 tape loops, played from a keyboard with a foot pedal."
+  },
+  {
+   "q": "Did Friends have a laugh track?",
+   "a": "Friends was performed for a studio audience, with some canned laughter added. Seinfeld worked the same way. The Big Bang Theory also taped in front of a real audience."
+  },
+  {
+   "q": "Are the people on laugh tracks dead?",
+   "a": "Some may be, but the claim that most of them are is out of date, because sound engineers keep adding new laughs to their collections."
+  },
+  {
+   "q": "Why does M*A*S*H have no laughs in the operating room?",
+   "a": "The producers refused to allow canned laughter in those scenes and CBS agreed. Most of the rest of the show had a laugh track in the United States, and British viewers saw it without one."
+  },
+  {
+   "q": "Are TV audience tickets free?",
+   "a": "Tickets to most tapings are free, and more go out than there are seats, so a ticket usually doesn't guarantee entry. Check the show's own page."
+  },
+  {
+   "q": "Do laugh tracks make jokes funnier?",
+   "a": "Often a little, mostly for short or weak jokes. In a 2019 study at University College London, added laughter raised the ratings of deliberately bad jokes, and real laughter raised them more than posed laughter."
+  },
+  {
+   "q": "Did the NFL ever punish a team for fake crowd noise?",
+   "a": "Yes. On March 30, 2015, the league fined the Atlanta Falcons $350,000 and took a fifth-round draft pick for playing recorded crowd noise."
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+[
+ {
+  "name": "The Laughing Song",
+  "who": "George W. Johnson",
+  "year": "1890",
+  "kind": "Record",
+  "what": "A song whose chorus is rhythmic laughter",
+  "detail": "First recorded for coin-operated cylinder machines; 50,000 copies claimed by the mid-1890s",
+  "source_url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/LaughingSong.pdf"
+ },
+ {
+  "name": "'A risa",
+  "who": "Berardo Cantalamessa",
+  "year": "1894",
+  "kind": "Record",
+  "what": "An Italian reworking of Johnson's song",
+  "detail": "Later used by Thomas Mann in Death in Venice, by Delia Casadei's account",
+  "source_url": "https://library.oapen.org/bitstream/20.500.12657/87600/1/risible.pdf"
+ },
+ {
+  "name": "Laughing Song",
+  "who": "Henry Klausen",
+  "year": "1904",
+  "kind": "Record",
+  "what": "A mournful refrain that turns into laughter",
+  "detail": "The Shah of Persia laughed out loud at it",
+  "source_url": "https://publicdomainreview.org/collection/the-laughing-song-1904/"
+ },
+ {
+  "name": "La risata",
+  "who": "Nicola Maldacea",
+  "year": "1906",
+  "kind": "Record",
+  "what": "A laugh that imitates a skipping record",
+  "detail": "One of the Italian laughing songs",
+  "source_url": "https://library.oapen.org/bitstream/20.500.12657/87600/1/risible.pdf"
+ },
+ {
+  "name": "Ticklish Reuben",
+  "who": "Cal Stewart as Uncle Josh",
+  "year": "1912",
+  "kind": "Record",
+  "what": "A laughing record in the Uncle Josh character",
+  "detail": "Victor 17232",
+  "source_url": "https://capsnews.org/apn1986-1.htm"
+ },
+ {
+  "name": "OKeh Laughing Record",
+  "who": "Uncredited; generally given as Lucie Bernardo and Otto Rathke",
+  "year": "1922",
+  "kind": "Record",
+  "what": "A cornet solo undone by a laughing woman and man",
+  "detail": "Generally traced to Berlin, 1920; sales over a million are often claimed and hard to verify",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2021/06/on-the-recording-registry-the-okeh-laughing-record-1922/"
+ },
+ {
+  "name": "Button Buster (Try not to Laugh)",
+  "who": "Uncredited",
+  "year": "1922",
+  "kind": "Record",
+  "what": "A laughing record on the Grey Gull label",
+  "detail": "A collectors' journal suspects Irene Young and Al Weston",
+  "source_url": "https://capsnews.org/apn1986-1.htm"
+ },
+ {
+  "name": "Cameo Laughing Record",
+  "who": "Uncredited",
+  "year": "1922",
+  "kind": "Record",
+  "what": "Laughter at a saxophonist's expense",
+  "detail": "Cameo 279; a collectors' journal names Irene Young and Al Weston",
+  "source_url": "https://capsnews.org/apn1986-1.htm"
+ },
+ {
+  "name": "The Laughing Policeman",
+  "who": "Charles Penrose as Charles Jolly",
+  "year": "1922",
+  "kind": "Record",
+  "what": "A comic song with a laughing chorus",
+  "detail": "Recorded in London for Regal; the year is approximate",
+  "source_url": "https://adp.library.ucsb.edu/index.php/matrix/refer/2000102292"
+ },
+ {
+  "name": "Henry's Music Lesson",
+  "who": "Sally Stembler and Edward Meeker",
+  "year": "1923",
+  "kind": "Record",
+  "what": "A music lesson that falls apart in laughter",
+  "detail": "One of the discs that followed the OKeh hit",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2021/06/on-the-recording-registry-the-okeh-laughing-record-1922/"
+ },
+ {
+  "name": "Starr Gennett Laughing Record",
+  "who": "Uncredited",
+  "year": "1925",
+  "kind": "Record",
+  "what": "Another label's laughing disc",
+  "detail": "Starr Gennett 9325",
+  "source_url": "https://capsnews.org/apn1986-1.htm"
+ },
+ {
+  "name": "Hyena Stomp",
+  "who": "Jelly Roll Morton, laughing by Lew LaMar",
+  "year": "1927",
+  "kind": "Song",
+  "what": "Jazz with a laugher on the record",
+  "detail": "Recorded in Chicago on June 4, 1927",
+  "source_url": "https://adp.library.ucsb.edu/index.php/matrix/refer/800012887"
+ },
+ {
+  "name": "Laughing Gas",
+  "who": "Cicely Courtneidge",
+  "year": "1932",
+  "kind": "Record",
+  "what": "A double-sided record of free-form laughing",
+  "detail": "Listed in a collectors' survey of laughing discs",
+  "source_url": "https://capsnews.org/apn1986-1.htm"
+ },
+ {
+  "name": "Laughin' Louie",
+  "who": "Louis Armstrong",
+  "year": "1933",
+  "kind": "Song",
+  "what": "Armstrong and his band reenact the OKeh record",
+  "detail": "Recorded in Chicago on April 24, 1933",
+  "source_url": "https://www.louisarmstronghouse.org/?p=4555"
+ },
+ {
+  "name": "The Jones Laughing Record",
+  "who": "Spike Jones",
+  "year": "1946",
+  "kind": "Record",
+  "what": "Flight of the Bumblebee interrupted by laughter",
+  "detail": "Directly inspired by the OKeh record",
+  "source_url": "https://blogs.loc.gov/now-see-hear/2021/06/on-the-recording-registry-the-okeh-laughing-record-1922/"
+ },
+ {
+  "name": "The Woody Woodpecker Song",
+  "who": "Kay Kyser, laugh by Harry Babbitt",
+  "year": "1948",
+  "kind": "Song",
+  "what": "A hit built around a cartoon bird's laugh",
+  "detail": "Recorded on New Year's Eve 1947; over 250,000 sold within ten days in June 1948",
+  "source_url": "https://cartoonresearch.com/?p=17368"
+ },
+ {
+  "name": "Santa's Laughing Song",
+  "who": "Santa Claus and His Helpers",
+  "year": "1954",
+  "kind": "Record",
+  "what": "A Christmas laughing record",
+  "detail": "Columbia 40577",
+  "source_url": "https://capsnews.org/apn1986-1.htm"
+ },
+ {
+  "name": "Laffing Sal",
+  "who": "Philadelphia Toboggan Company",
+  "year": "c. 1930",
+  "kind": "Machine",
+  "what": "A six-foot funhouse figure with a recorded howl",
+  "detail": "Laugh played from 78 rpm records; some reports say 250 were built, others 500",
+  "source_url": "https://www.atlasobscura.com/articles/6584"
+ },
+ {
+  "name": "Laffing Sam",
+  "who": "Philadelphia Toboggan Company",
+  "year": "1930s",
+  "kind": "Machine",
+  "what": "Sal's male partner",
+  "detail": "Paired with her in US funhouses of the 1930s and 1940s",
+  "source_url": "https://museemechanique.org/3.html"
+ },
+ {
+  "name": "Laughing Sal of Euclid Beach",
+  "who": "Philadelphia Toboggan Company",
+  "year": "1930s",
+  "kind": "Machine",
+  "what": "A Sal in a glass case at the Surprise House",
+  "detail": "Stayed until the park closed in 1969; bought at auction in 1997",
+  "source_url": "https://clevelandhistorical.org/items/show/559"
+ },
+ {
+  "name": "Jolly Jack Tar",
+  "who": "Unknown",
+  "year": "Undated",
+  "kind": "Machine",
+  "what": "A sailor in a wooden booth who laughs for a penny",
+  "detail": "Seaside backdrop, full naval dress; its exact age is unknown",
+  "source_url": "https://watermill.org.uk/blog/?p=579"
+ },
+ {
+  "name": "Bag Full of Laughs",
+  "who": "Gund",
+  "year": "1970",
+  "kind": "Toy",
+  "what": "A bag with a hidden button and half a minute of laughter",
+  "detail": "About $5; over a million shipped by January 1970",
+  "source_url": "https://time.com/archive/6875243/modern-living-the-laugh-tycoon/"
+ },
+ {
+  "name": "The Laugh Machine",
+  "who": "Louis Marx",
+  "year": "1970",
+  "kind": "Toy",
+  "what": "A rival laughing toy",
+  "detail": "Named by TIME among the competitors to Gund's bag",
+  "source_url": "https://time.com/archive/6875243/modern-living-the-laugh-tycoon/"
+ },
+ {
+  "name": "Tickle Me Elmo",
+  "who": "Tyco; Ron Dubren and Greg Hyman",
+  "year": "1996",
+  "kind": "Toy",
+  "what": "A doll that giggles and shakes",
+  "detail": "$29.95; more than 1.2 million reportedly sold by the end of 1996",
+  "source_url": "https://www.mentalfloss.com/article/83563/oral-history-tickle-me-elmo-turns-20"
+ },
+ {
+  "name": "The Shadow",
+  "who": "Frank Readick",
+  "year": "1930s",
+  "kind": "Film and TV",
+  "what": "A sibilant radio laugh",
+  "detail": "His recordings opened and closed the show after Orson Welles took the role in 1937",
+  "source_url": "https://thepulp.net/thatspulp/?p=410"
+ },
+ {
+  "name": "Woody Woodpecker",
+  "who": "Mel Blanc",
+  "year": "1940s",
+  "kind": "Film and TV",
+  "what": "A cartoon bird's staccato laugh",
+  "detail": "Blanc said he had first given it to Bugs Bunny; a judge later dismissed his $520,000 suit to protect it",
+  "source_url": "https://www.upi.com/Archives/1989/07/10/Mel-Blanc-voice-of-a-thousand-cartoons-dies-at-81/6200616046400/"
+ },
+ {
+  "name": "Muttley",
+  "who": "Don Messick",
+  "year": "Late 1960s",
+  "kind": "Film and TV",
+  "what": "A snickering cartoon hound",
+  "detail": "From Dastardly and Muttley; his Animation World obituary calls the dog \"the snickering hound\"",
+  "source_url": "https://www.awn.com/mag/issue2.9/2.9pages/2.9passing.html"
+ },
+ {
+  "name": "Wipe Out",
+  "who": "The Surfaris, laugh by Dale Smallin",
+  "year": "1963",
+  "kind": "Song",
+  "what": "A witchy cackle before the drums",
+  "detail": "The band's manager did it in one take, by his account",
+  "source_url": "https://www.newsreview.com/sacramento/content/an-unforgettable-laugh/1384357"
+ },
+ {
+  "name": "Within You Without You",
+  "who": "The Beatles",
+  "year": "1967",
+  "kind": "Song",
+  "what": "A burst of crowd laughter at the end",
+  "detail": "From an EMI tape labeled Volume 6: Applause and Laughter",
+  "source_url": "https://www.the-paulmccartney-project.com/session/mixing-within-you-without-you"
+ },
+ {
+  "name": "Brain Damage",
+  "who": "Pink Floyd, laugh by Peter Watts",
+  "year": "1973",
+  "kind": "Song",
+  "what": "Laughter from the band's road manager",
+  "detail": "He can also be heard on Speak to Me",
+  "source_url": "https://961therocket.iheart.com/content/2017-07-20-pink-floyd-the-dark-side-of-naomi-watts"
+ },
+ {
+  "name": "Thriller",
+  "who": "Michael Jackson, laugh by Vincent Price",
+  "year": "1982",
+  "kind": "Song",
+  "what": "A horror actor's closing laugh",
+  "detail": "Price took a flat $20,000 and did his part in two takes",
+  "source_url": "https://www.legacy.com/news/no-mere-mortal-vincent-price-and-michael-jacksons-thriller"
+ },
+ {
+  "name": "Salacious B. Crumb",
+  "who": "Mark Dodson",
+  "year": "1983",
+  "kind": "Film and TV",
+  "what": "A screeching giggle from Jabba the Hutt's jester",
+  "detail": "From Return of the Jedi",
+  "source_url": "https://www.avclub.com/r-i-p-mark-dodson-star-wars-salacious-b-crumb-1851304089"
+ },
+ {
+  "name": "The Joker",
+  "who": "Jack Nicholson",
+  "year": "1989",
+  "kind": "Film and TV",
+  "what": "A laugh close to the actor's own",
+  "detail": "From Batman",
+  "source_url": "https://slate.com/culture/2019/10/joker-laughs-ranked-joaquin-phoenix-heath-ledger.html"
+ },
+ {
+  "name": "The Joker",
+  "who": "Mark Hamill",
+  "year": "1993",
+  "kind": "Film and TV",
+  "what": "A hyena-like howl",
+  "detail": "As heard in Batman: Mask of the Phantasm; grew out of the laugh he used as Mozart in Amadeus",
+  "source_url": "https://slate.com/culture/2019/10/joker-laughs-ranked-joaquin-phoenix-heath-ledger.html"
+ },
+ {
+  "name": "Two Young Kids Giggle (Diddy laugh)",
+  "who": "Unknown children",
+  "year": "Late 1970s",
+  "kind": "Film and TV",
+  "what": "A stock recording reused in films, ads and games",
+  "detail": "Nicknamed after Diddy Kong Racing, 1997",
+  "source_url": "https://www.espinof.com/otros/hay-sonido-que-llevas-escuchando-toda-vida-darte-cuenta-no-tu-alarma-movil-risa-que-hollywood-ha-reciclado-anos"
+ },
+ {
+  "name": "El Risitas",
+  "who": "Juan Joya Borja",
+  "year": "2007",
+  "kind": "Film and TV",
+  "what": "A wheezing laugh during a TV interview",
+  "detail": "Became a subtitled meme and the KEKW emote",
+  "source_url": "https://dailydot.com/memes/kekw-meaning/"
+ },
+ {
+  "name": "The Joker",
+  "who": "Joaquin Phoenix",
+  "year": "2019",
+  "kind": "Film and TV",
+  "what": "Uncontrollable laughter written as a neurological condition",
+  "detail": "From Joker",
+  "source_url": "https://slate.com/culture/2019/10/joker-laughs-ranked-joaquin-phoenix-heath-ledger.html"
+ }
+]

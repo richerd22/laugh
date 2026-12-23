@@ -1,0 +1,122 @@
+[
+ {
+  "q": "How many laughs did the Laff Box usually hold, by the usual count?",
+  "options": [
+   "32",
+   "120",
+   "320",
+   "3,200"
+  ],
+  "answer": 2,
+  "why": "Thirty-two loops with 10 laughs on each.",
+  "section": "box"
+ },
+ {
+  "q": "In a Paris theater, what was a rieur hired to do?",
+  "options": [
+   "Weep",
+   "Laugh",
+   "Sell oranges",
+   "Shout for an encore"
+  ],
+  "answer": 1,
+  "why": "There were separate jobs for weeping and for demanding encores.",
+  "section": "history"
+ },
+ {
+  "q": "Where was the Laff Box repaired when it broke down on a job, by one account?",
+  "options": [
+   "A men's room",
+   "A parking lot",
+   "The control room",
+   "A church"
+  ],
+  "answer": 0,
+  "why": "Behind a locked door, so nobody could see inside.",
+  "section": "box"
+ },
+ {
+  "q": "Which part of M*A*S*H never had canned laughter?",
+  "options": [
+   "The mess tent",
+   "The operating room",
+   "The opening titles",
+   "The colonel's office"
+  ],
+  "answer": 1,
+  "why": "The producers refused, and CBS gave way on that one set.",
+  "section": "shows"
+ },
+ {
+  "q": "What did Ed Wynn's announcer do in 1922 when the comedian met silence?",
+  "options": [
+   "Played a record",
+   "Rounded up staff from the building",
+   "Cut to the news",
+   "Clapped by himself"
+  ],
+  "answer": 1,
+  "why": "Electricians, cleaning women and telephone operators came in and laughed.",
+  "section": "history"
+ },
+ {
+  "q": "Why do shows give out more tickets than seats?",
+  "options": [
+   "To raise money",
+   "Because free tickets have a no-show problem",
+   "To set records",
+   "The fire code asks for it"
+  ],
+  "answer": 1,
+  "why": "A ticket is an invitation to line up.",
+  "section": "audience"
+ },
+ {
+  "q": "What was George Harrison's laughter on a Beatles track taken from?",
+  "options": [
+   "A party",
+   "An EMI tape of applause and laughter",
+   "A radio play",
+   "The band's fans"
+  ],
+  "answer": 1,
+  "why": "The tape was labeled Volume 6. George Martin argued against it.",
+  "section": "records"
+ },
+ {
+  "q": "In Provine's study of everyday talk, who laughed more?",
+  "options": [
+   "The person listening",
+   "The person speaking",
+   "Neither",
+   "Whoever arrived last"
+  ],
+  "answer": 1,
+  "why": "Speakers were 46 percent more likely to laugh than listeners.",
+  "section": "science"
+ },
+ {
+  "q": "How do people type laughter in Thai?",
+  "options": [
+   "555",
+   "jajaja",
+   "www",
+   "kkkk"
+  ],
+  "answer": 0,
+  "why": "The number five is said \"ha.\"",
+  "section": "world"
+ },
+ {
+  "q": "What did El Chavo's creator do about recorded laughs in 1982?",
+  "options": [
+   "Made them louder",
+   "Dropped them and said so on air",
+   "Hired a claque",
+   "Sold them"
+  ],
+  "answer": 1,
+  "why": "An announcer told viewers it was out of respect for the public.",
+  "section": "world"
+ }
+]

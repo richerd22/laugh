@@ -1,0 +1,63 @@
+# The Laugh: how laugh tracks work - the Laff Box, canned laughter, studio audiences and who is really laughing
+
+> An independent, cited field guide to laugh tracks and audiences: Charley Douglass and the Laff Box, which sitcoms used canned laughter, how studio audiences and warm-up comics work, hired clappers, crowd noise in empty stadiums, laughing records and what experiments found.
+
+Independent cited field guide, 24,813 words, 319 sources, updated December 2026. Independent. Not affiliated with any show, network, studio, team or maker. General information, not legal advice.
+
+## Sections
+- [Nobody laughs alone](https://laugh.cold.fyi/basics/): A laugh track is recorded audience laughter on a show's soundtrack, and it can come from the people who were in the room, from a library of other people's laughs, or from both at once. Television wanted it because comedy had always been played to a crowd and the new audience was sitting at home. Most arguments about "fake laughs" are really about which of the three you are hearing.
+- [Paid to clap](https://laugh.cold.fyi/history/): Audiences were being hired, coached and faked long before television. Nero had thousands of trained applauders, the Paris Opera ran on a professional claque whose leader earned as much as its stars, and radio spent its first decade unsure whether anyone at home should hear a crowd laugh. By 1950 there was magnetic tape, a drawer of saved laughs and a small NBC sitcom with no audience at all.
+- [The man with the padlocked box](https://laugh.cold.fyi/box/): Charley Douglass, a CBS sound engineer, built a machine in the early 1950s that played taped laughs from a keyboard, and for years he had close to a monopoly on the canned laughter in American television. The usual count is 320 laughs on 32 tape loops. He kept the thing padlocked, charged about $100 a day, and collected an Emmy in 1992.
+- [With laughs, without laughs](https://laugh.cold.fyi/shows/): American sitcoms split early into shows filmed in front of people and shows filmed like movies, and for years the networks insisted the second kind get laughs from a machine. A 1965 test on *Hogan's Heroes* hardened that rule at CBS. Creators fought it for decades, and by the 2000s *The Office*, *Arrested Development* and *Modern Family* had made silence normal.
+- [Six hours for 22 minutes](https://laugh.cold.fyi/audience/): Seats at most TV tapings are free, and more tickets go out than there are chairs, so a ticket is an invitation to line up. A half-hour sitcom usually keeps its audience for three to five hours while scenes are played two, three or ten times. A warm-up comic holds the room together in the gaps, microphones hang overhead to catch it, and some of the people laughing may be on the clock.
+- [Turn up the crowd](https://laugh.cold.fyi/crowd/): Applause spreads by ear: the more of the room you can hear clapping, the likelier you are to join, and to stop. People have been adding to that sound for a long time, on live albums, in stadiums and on awards shows. In 2020, with the seats empty, sports leagues did it openly, with laptops, faders and recordings from video games.
+- [Other countries, other laughs](https://laugh.cold.fyi/world/): Countries have answered canned laughter in different ways: Britain mostly kept a real audience in the room, Argentina hired people to laugh on cue, and the creator of *El Chavo del Ocho* dropped the laughs and had an announcer say so. When a show crosses a border its laughter often gets replaced, or vanishes. India put a laughing judge in a chair, China gave its laughers a job title, and online every language spells the noise its own way.
+- [Does it work?](https://laugh.cold.fyi/science/): Often, a little. In experiments since 1972, people who hear others laughing have tended to laugh more themselves, and often rated the material funnier. In at least two studies the help went to weaker material. The effect shrinks or disappears when the laughers seem to be the wrong crowd, when the show is already good, or when a whole sitcom episode replaces a single gag.
+- [The laughing record](https://laugh.cold.fyi/records/): People were paying to hear a stranger laugh by 1890, when a former street singer named George W. Johnson started recording his laughing song on wax cylinders. A cornet solo ruined by giggling became one of the big discs of the 1920s, and recorded laughter went on to funhouse figures, cloth bags with a button, nightclub LPs and pop songs.
+- [Who's laughing now](https://laugh.cold.fyi/now/): The sitcom taped in front of a crowd is down to a handful of shows, though NBC launched a new one in October 2026 and an old one topped the streaming chart that summer. Late night has lost some of its best-known seats. The laugh itself has moved to phone clips, live podcasts, five-second soundboard buttons and voice software that giggles when you type a word in brackets.
+
+## Tools and data
+- Which sitcoms used a laugh track, and which had an audience: https://laugh.cold.fyi/sitcoms/ (data https://laugh.cold.fyi/sitcoms.json)
+- Studio audiences: shows, studios and ticket services: https://laugh.cold.fyi/rooms/ (data https://laugh.cold.fyi/rooms.json)
+- Laughter experiments: canned laughs, contagion, applause and brains: https://laugh.cold.fyi/studies/ (data https://laugh.cold.fyi/studies.json)
+- Recorded laughs: laughing records, machines, songs and toys: https://laugh.cold.fyi/laughs/ (data https://laugh.cold.fyi/laughs.json)
+- https://laugh.cold.fyi/sections.json, https://laugh.cold.fyi/sources.json, https://laugh.cold.fyi/timeline.json
+- Everything on one page: https://laugh.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

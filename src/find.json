@@ -1,0 +1,103 @@
+{
+ "name": "The Laugh",
+ "titles": {
+  "audience": "How TV studio audiences and free tickets work",
+  "basics": "What a laugh track is, and why shows used one",
+  "box": "Charley Douglass and the Laff Box",
+  "crowd": "Clapping, booing and fake crowd noise",
+  "history": "Paid applause: claques, radio audiences, the first laugh track",
+  "now": "Do sitcoms still use laugh tracks?",
+  "records": "Laughing records, laughing bags and famous laughs",
+  "science": "Do laugh tracks work? The science of laughter",
+  "shows": "Which sitcoms had laugh tracks: MASH, Friends, Seinfeld",
+  "world": "Laugh tracks around the world"
+ },
+ "noticed": [
+  [
+   "Is that a real audience?",
+   "/basics/#how-can-you-tell-if-the-laughter-is-real"
+  ],
+  [
+   "Everyone went 'whoooo'",
+   "/crowd/#why-do-sitcom-audiences-go-whoo-when-someone-walks-in"
+  ],
+  [
+   "The laughing people are dead now",
+   "/basics/#are-the-people-on-laugh-tracks-dead"
+  ],
+  [
+   "They laughed at the same joke four times",
+   "/audience/#do-audiences-have-to-laugh-at-the-same-joke-again"
+  ],
+  [
+   "Nobody laughs in the operating room",
+   "/shows/#why-is-there-no-laugh-track-in-the-mas-h-operating-room"
+  ],
+  [
+   "A cartoon with an audience?",
+   "/shows/#why-did-cartoons-have-laugh-tracks"
+  ],
+  [
+   "The stadium was empty but roaring",
+   "/crowd/#how-did-crowd-noise-work-in-empty-stadiums-in-2020"
+  ],
+  [
+   "The clapping just stopped",
+   "/crowd/#why-does-applause-stop"
+  ],
+  [
+   "Nero paid them to clap",
+   "/history/#did-nero-really-pay-people-to-applaud"
+  ],
+  [
+   "I had a ticket and no seat",
+   "/audience/#why-are-tv-audience-tickets-free-and-why-isn-t-a-ticket-a-seat"
+  ],
+  [
+   "Do rats laugh?",
+   "/science/#do-animals-laugh-and-what-does-tickling-prove"
+  ],
+  [
+   "A whole school couldn't stop",
+   "/science/#what-was-the-1962-laughter-epidemic"
+  ]
+ ],
+ "headings": {
+  "basics": {
+   "what-are-the-words-for-it": "What are the words for canned laughter?"
+  },
+  "box": {
+   "where-did-the-laughs-come-from": "Where did the Laff Box's laughs come from?"
+  },
+  "now": {
+   "what-happened-to-the-revivals": "What happened to the sitcom revivals?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "crowd": [
+   {
+    "at": "why-does-everyone-start-clapping-at-once",
+    "name": "The Click",
+    "url": "https://click.cold.fyi/body/#why-do-crowds-clap-in-sync-and-then-lose-it",
+    "text": "Why do crowds clap in sync, and then lose it?"
+   }
+  ],
+  "records": [
+   {
+    "at": "is-there-a-wilhelm-scream-of-laughter",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/sound/#what-is-the-wilhelm-scream",
+    "text": "What is the Wilhelm scream?"
+   }
+  ],
+  "box": [
+   {
+    "at": "how-did-the-laff-box-work",
+    "name": "The Multiplex",
+    "url": "https://multiplex.cold.fyi/sound/#what-is-foley",
+    "text": "What is Foley?"
+   }
+  ]
+ }
+}
